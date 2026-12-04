@@ -2,7 +2,7 @@
 **Introducción a las Ciencias de la Computación (Semestre 2027-1)**  
 **Facultad de Ciencias, UNAM**
 
---- //voy voy voy aun no acabo
+
 
 ## Datos del alumno
 
